@@ -1,4 +1,4 @@
-CloudBnB API Routes
+iBook API Routes
  1. ### Log In a User
 
 Logs in a current user with valid credentials and returns the current user's
